@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261202204712-d5f13fc85265
-	github.com/0magnet/websh v0.0.1-0.20261207171757-eb7d5bfc16e2
+	github.com/0magnet/websh v0.0.1-0.20261207172349-7e5bf4611c5a
 	github.com/gdamore/tcell/v3 v3.6.0
 	github.com/rivo/uniseg v0.4.7
 	github.com/spf13/cobra v1.10.2
