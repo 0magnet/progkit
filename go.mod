@@ -4,14 +4,14 @@ go 1.27.0
 
 require (
 	github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a
-	github.com/0magnet/websh v0.0.1-0.20261209191220-9558fdb86a16
+	github.com/0magnet/websh v0.0.1-0.20261210210426-6ba74935ca4c
 	github.com/gdamore/tcell/v3 v3.6.0
 	github.com/rivo/uniseg v0.4.7
 	github.com/spf13/cobra v1.10.2
 )
 
 require (
-	github.com/0magnet/bottle v0.0.1-0.20261204170620-754a3da38e36 // indirect
+	github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50 // indirect
 	github.com/clipperhouse/displaywidth v0.11.0 // indirect
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/fatih/color v1.19.0 // indirect
