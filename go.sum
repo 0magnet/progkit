@@ -2,8 +2,8 @@ github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50 h1:Pnd9wvZd8MhMwZ
 github.com/0magnet/bottle v0.0.1-0.20261210171325-9462206cff50/go.mod h1:02z8sWzqF3QH4SjMxnx5bnysFUqsw9CdUTtIj+CIxkw=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a h1:PQqmLJhqdNtUoPmQIcGsBvRij8mCubbR5Y8CwVsgwG0=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a/go.mod h1:14giSX+Gl0QaGAFGuYXOP4OUufbXkW9CDmZdhKei4rI=
-github.com/0magnet/websh v0.0.1-0.20261213200722-b63c4a3a1e39 h1:LMQg55UFuOoNIk7exENhg6JEPfENA9BWAAkEcew29CA=
-github.com/0magnet/websh v0.0.1-0.20261213200722-b63c4a3a1e39/go.mod h1:6uLqp23HYAQgrcMgntOZVlGYmvWkU4pELM8DIXc1QWk=
+github.com/0magnet/websh v0.0.1-0.20261214225938-a0cac2c52995 h1:ZF/xt/mnZru94H2QtORjxPLTeP4jUJRZ4qg4l/1udK8=
+github.com/0magnet/websh v0.0.1-0.20261214225938-a0cac2c52995/go.mod h1:oMFFPLgV+O/rF/UN+LaQgpkFYqu/NPZSclBqsMHOW8U=
 github.com/clipperhouse/displaywidth v0.11.0 h1:lBc6kY44VFw+TDx4I8opi/EtL9m20WSEFgwIwO+UVM8=
 github.com/clipperhouse/displaywidth v0.11.0/go.mod h1:bkrFNkf81G8HyVqmKGxsPufD3JhNl3dSqnGhOoSD/o0=
 github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJv2v7Vk=
