@@ -2,8 +2,8 @@ github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770 h1:Qms3Xr45rQjh0A
 github.com/0magnet/bottle v0.0.1-0.20261215212404-2f365bc61770/go.mod h1:02z8sWzqF3QH4SjMxnx5bnysFUqsw9CdUTtIj+CIxkw=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a h1:PQqmLJhqdNtUoPmQIcGsBvRij8mCubbR5Y8CwVsgwG0=
 github.com/0magnet/calvin v0.0.1-0.20261209190639-8ddf7a030c9a/go.mod h1:14giSX+Gl0QaGAFGuYXOP4OUufbXkW9CDmZdhKei4rI=
-github.com/0magnet/websh v0.0.1-0.20261221131710-d912aa53ccca h1:wfWCdDvcZkrgLWh8OdvCIgnBZaOtedUOnYzM6j7zzHg=
-github.com/0magnet/websh v0.0.1-0.20261221131710-d912aa53ccca/go.mod h1:Subda7RUDlVNzr8jeKxaI9bEj499rvaS3UMrAtXiyJQ=
+github.com/0magnet/websh v0.0.1-0.20261222125439-3aa065b74dd6 h1:veKvIH52RbdxobPpGUc3LOdIZ3SNXYQgxSpO1Q7twG0=
+github.com/0magnet/websh v0.0.1-0.20261222125439-3aa065b74dd6/go.mod h1:GCDbvbkAwBZg4Y0iqZVaDMdtWKq9K0qm64j/8WMJd10=
 github.com/clipperhouse/displaywidth v0.11.0 h1:lBc6kY44VFw+TDx4I8opi/EtL9m20WSEFgwIwO+UVM8=
 github.com/clipperhouse/displaywidth v0.11.0/go.mod h1:bkrFNkf81G8HyVqmKGxsPufD3JhNl3dSqnGhOoSD/o0=
 github.com/clipperhouse/uax29/v2 v2.7.0 h1:+gs4oBZ2gPfVrKPthwbMzWZDaAFPGYK72F0NJv2v7Vk=
@@ -22,8 +22,8 @@ github.com/inconshreveable/mousetrap v1.1.0 h1:wN+x4NVGpMsO7ErUn/mUI3vEoE6Jt13X2
 github.com/inconshreveable/mousetrap v1.1.0/go.mod h1:vpF70FUmC8bwa3OWnCshd2FqLfsEA9PFc4w1p2J65bw=
 github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67 h1:Tvwyd0EVWtyFYjd3dSbbFH9PWRz4A5l274RhpcXc1gc=
 github.com/ivanpirog/coloredcobra v1.0.2-0.20261108023330-9f19e1d2ab67/go.mod h1:csDZxFD5oWCy1x8hxXVD4txpYQgo12WOcLS7JON5SVE=
-github.com/lucasb-eyer/go-colorful v1.4.1 h1:1EO+WB73+EH8EVbzlrG3KLAfEypQWVHIBqlTf+2hNss=
-github.com/lucasb-eyer/go-colorful v1.4.1/go.mod h1:R4dSotOR9KMtayYi1e77YzuveK+i7ruzyGqttikkLy0=
+github.com/lucasb-eyer/go-colorful v1.5.0 h1:sMisPWYMqx44KOS7A8m6jWeQhQ5utSHdfif04hL5FKQ=
+github.com/lucasb-eyer/go-colorful v1.5.0/go.mod h1:R4dSotOR9KMtayYi1e77YzuveK+i7ruzyGqttikkLy0=
 github.com/mattn/go-colorable v0.1.13/go.mod h1:7S9/ev0klgBDR4GtXTXX8a3vIGJpMovkB8vQcUbaXHg=
 github.com/mattn/go-colorable v0.1.16 h1:+2YjeAe7xP1OQbZW1jERPWWCDLlNqFNCvjiqGiAt84A=
 github.com/mattn/go-colorable v0.1.16/go.mod h1:6LmQG8QLFO4G5z1gPvYEzlUgJ2wF+stgPZH1UqBm1s8=
